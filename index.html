@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Roti King | Authentic Malaysian Cuisine</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+    <div class="content">
+        <header>
+            <div class="logo">
+                <img src="assets/logo.png" alt="Roti King Logo" id="logo-img">
+                <h1>Roti King</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#booking">Book a Table</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">☰</div>
+        </header>
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <h2>Authentic Malaysian Taste</h2>
+                <p>Crispy Roti Canai, Rich Curries & Warm Hospitality in the Heart of London</p>
+                <div class="cta-buttons">
+                    <button class="btn-primary" id="bookNowBtn">Book Your Table</button>
+                    <button class="btn-secondary" id="orderNowBtn">Order Online</button>
+                </div>
+            </div>
+        </section>
+        <section id="menu" class="menu-section">
+            <h2>Our Signature Dishes</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <img src="assets/dish1.jpg" alt="Roti Canai">
+                    <h3>Roti Canai</h3>
+                    <p>Flaky, crispy roti served with rich chicken or beef curry</p>
+                    <span class="price">£7.50</span>
+                </div>
+                <div class="menu-card">
+                    <img src="assets/dish2.jpg" alt="Nasi Lemak">
+                    <h3>Nasi Lemak</h3>
+                    <p>Coconut rice with sambal, fried chicken, egg, and peanuts</p>
+                    <span class="price">£9.90</span>
+                </div>
+                <div class="menu-card">
+                    <img src="assets/dish3.jpg" alt="Mee Goreng">
+                    <h3>Mee Goreng</h3>
+                    <p>Spicy fried noodles with prawns, chicken, and vegetables</p>
+                    <span class="price">£8.90</span>
+                </div>
+            </div>
+        </section>
+        <section id="booking" class="booking-section">
+            <h2>Reserve Your Experience</h2>
+            <form id="bookingForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="date" required>
+                <input type="time" required>
+                <select required>
+                    <option value="">Number of Guests</option>
+                    <option>2 guests</option>
+                    <option>4 guests</option>
+                    <option>6 guests</option>
+                    <option>8+ guests</option>
+                </select>
+                <button type="submit" class="btn-primary">Confirm Booking</button>
+            </form>
+            <div id="bookingMessage" style="display:none; margin-top:20px; color:green;"></div>
+        </section>
+        <footer id="contact">
+            <div class="footer-info">
+                <div>
+                    <h4>Locations</h4>
+                    <p>Battersea • Euston • Waterloo • Spitalfields • Brighton • Edinburgh</p>
+                </div>
+                <div>
+                    <h4>Follow Us</h4>
+                    <p>Instagram: @rotikinguk</p>
+                </div>
+            </div>
+            <p>© 2026 Roti King. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="js/main.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</body>
+</html>

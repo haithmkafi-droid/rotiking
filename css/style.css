@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    color: white;
+    overflow-x: hidden;
+    background: #0a0a0a;
+}
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+.content {
+    position: relative;
+    z-index: 1;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+nav ul li a:hover {
+    color: #ff8c42;
+}
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+.hero-text h2 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+.hero-text p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    max-width: 700px;
+}
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.btn-primary, .btn-secondary {
+    padding: 14px 32px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn-primary {
+    background: #ff8c42;
+    color: #1a1a1a;
+}
+.btn-primary:hover {
+    background: #e67e22;
+    transform: scale(1.05);
+}
+.btn-secondary {
+    background: transparent;
+    border: 2px solid #ff8c42;
+    color: white;
+}
+.btn-secondary:hover {
+    background: #ff8c42;
+    color: #1a1a1a;
+}
+.menu-section, .booking-section {
+    padding: 80px 40px;
+    text-align: center;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(8px);
+    margin: 40px 20px;
+    border-radius: 32px;
+}
+.menu-section h2, .booking-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+.menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.menu-card {
+    background: rgba(255,255,255,0.1);
+    border-radius: 24px;
+    padding: 20px;
+    width: 280px;
+    backdrop-filter: blur(5px);
+    transition: 0.3s;
+}
+.menu-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255,255,255,0.2);
+}
+.menu-card img {
+    width: 100%;
+    border-radius: 20px;
+    height: 180px;
+    object-fit: cover;
+}
+.menu-card h3 {
+    margin: 15px 0 10px;
+    font-size: 1.5rem;
+}
+.price {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #ff8c42;
+    font-size: 1.3rem;
+}
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+input, select, button {
+    padding: 14px;
+    border-radius: 40px;
+    border: none;
+    font-size: 1rem;
+}
+input, select {
+    background: rgba(255,255,255,0.2);
+    color: white;
+    backdrop-filter: blur(5px);
+}
+input::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+footer {
+    background: rgba(0,0,0,0.8);
+    padding: 40px;
+    text-align: center;
+    margin-top: 60px;
+}
+.footer-info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+@media (max-width: 768px) {
+    header {
+        padding: 15px 20px;
+    }
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background: rgba(0,0,0,0.9);
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        left: 20px;
+        border-radius: 20px;
+        padding: 20px;
+        text-align: center;
+        gap: 15px;
+    }
+    nav ul.show {
+        display: flex;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    .hero-text h2 {
+        font-size: 2rem;
+    }
+    .hero-text p {
+        font-size: 1rem;
+    }
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    .menu-section, .booking-section {
+        padding: 40px 20px;
+    }
+}
